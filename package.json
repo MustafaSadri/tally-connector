@@ -1,0 +1,25 @@
+{
+  "name": "tally-mongo-sync-connector",
+  "version": "1.0.0",
+  "description": "Local sync connector: TallyPrime XML → MongoDB Atlas",
+  "main": "sync.js",
+  "scripts": {
+    "health": "node health.js",
+    "sync:daily": "node sync.js --daily",
+    "sync:full": "node sync.js --full",
+    "sync:mock": "node sync.js --daily --mock"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "fast-xml-parser": "^4.4.0",
+    "mongodb": "^6.8.0",
+    "winston": "^3.13.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["tally", "mongodb", "sync", "connector", "accounting"],
+  "license": "MIT"
+}
